@@ -1,7 +1,7 @@
 (function(root){'use strict';root.MeraGuide={blocks:[
   [
     "title",
-    "МЕРА / Пошаговая инструкция заказчика"
+    "Свой план / Пошаговая инструкция заказчика"
   ],
   [
     "text",

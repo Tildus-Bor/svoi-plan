@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://tildus-bor.github.io/svoi-plan/sitemap.xml
